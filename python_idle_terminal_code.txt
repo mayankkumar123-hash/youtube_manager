@@ -1,0 +1,268 @@
+python
+Traceback (most recent call last):
+  File "<pyshell#0>", line 1, in <module>
+    python
+NameError: name 'python' is not defined
+print("chai")]
+SyntaxError: unmatched ']'
+print("chai")
+chai
+3*9
+27
+3-5
+-2
+"chai"*4
+'chaichaichaichai'
+score = 100
+score
+100
+import os
+os.getcwd()
+'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python313'
+for c in "chai":
+    print(c)
+
+    
+c
+h
+a
+i
+import sys
+sys.platform
+'win32'
+import mayank
+Traceback (most recent call last):
+  File "<pyshell#15>", line 1, in <module>
+    import mayank
+ModuleNotFoundError: No module named 'mayank'
+import mayank
+Traceback (most recent call last):
+  File "<pyshell#16>", line 1, in <module>
+    import mayank
+ModuleNotFoundError: No module named 'mayank'
+import mayank.py
+Traceback (most recent call last):
+  File "<pyshell#17>", line 1, in <module>
+    import mayank.py
+ModuleNotFoundError: No module named 'mayank'
+
+================================ RESTART: Shell ================================
+import mayank
+Traceback (most recent call last):
+  File "<pyshell#18>", line 1, in <module>
+    import mayank
+ModuleNotFoundError: No module named 'mayank'
+mayank.chai("mint tea")
+Traceback (most recent call last):
+  File "<pyshell#19>", line 1, in <module>
+    mayank.chai("mint tea")
+NameError: name 'mayank' is not defined
+
+==== RESTART: C:\Users\HP\OneDrive\Desktop\python practice\python\mayank.py ====
+chai aur python
+cofee aur python
+import mayank
+chai aur python
+cofee aur python
+mayank.chai("mint tea")
+mint tea
+mayank.chai_one
+Traceback (most recent call last):
+  File "<pyshell#22>", line 1, in <module>
+    mayank.chai_one
+AttributeError: module 'mayank' has no attribute 'chai_one'
+from importlib import reload
+reload(mayank)
+chai aur python
+lemon tea
+<module 'mayank' from 'C:\\Users\\HP\\OneDrive\\Desktop\\python practice\\python\\mayank.py'>
+mayank.chai
+<function chai at 0x000001FC525E51C0>
+mayank.chai
+<function chai at 0x000001FC525E51C0>
+mayank.chai_one
+'lemon tea'
+mayank.chai_two
+'ginger tea'
+mayank.chai_three
+'masal tea'
+
+
+importnat concepts in python
+12+12
+24
+2.5 * 5
+12.5
+2 ** 100
+1267650600228229401496703205376
+import math
+math.pi
+3.141592653589793
+import random
+random.random
+<built-in method random of Random object at 0x000002173D6D9000>
+random.random()
+0.16744265149972715
+
+username = "chaiaurcode"
+len(username)
+11
+username[0]
+'c'
+username[0] = 'A'
+Traceback (most recent call last):
+  File "<pyshell#15>", line 1, in <module>
+    username[0] = 'A'
+TypeError: 'str' object does not support item assignment
+username[-1]
+'e'
+username[0]
+'c'
+username[-2]
+'d'
+username[1:4]
+'hai'
+dir[username]
+Traceback (most recent call last):
+  File "<pyshell#20>", line 1, in <module>
+    dir[username]
+TypeError: 'builtin_function_or_method' object is not subscriptable
+dir(username)
+['__add__', '__class__', '__contains__', '__delattr__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getitem__', '__getnewargs__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__iter__', '__le__', '__len__', '__lt__', '__mod__', '__mul__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__rmod__', '__rmul__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', 'capitalize', 'casefold', 'center', 'count', 'encode', 'endswith', 'expandtabs', 'find', 'format', 'format_map', 'index', 'isalnum', 'isalpha', 'isascii', 'isdecimal', 'isdigit', 'isidentifier', 'islower', 'isnumeric', 'isprintable', 'isspace', 'istitle', 'isupper', 'join', 'ljust', 'lower', 'lstrip', 'maketrans', 'partition', 'removeprefix', 'removesuffix', 'replace', 'rfind', 'rindex', 'rjust', 'rpartition', 'rsplit', 'rstrip', 'split', 'splitlines', 'startswith', 'strip', 'swapcase', 'title', 'translate', 'upper', 'zfill']
+
+mylist = [123, "chai", 3.14]
+mylist
+[123, 'chai', 3.14]
+len(mylist)
+3
+mylist[0]
+123
+mylist[1]
+'chai'
+mylist[2]
+3.1
+
+import sys
+sys.getrefcount(24906)
+2
+sys.getrefcount('mayank')
+4294967295
+sys.getrefcount('mayank')
+4294967295
+sys.getrefcount(1)
+4294967295
+
+********important for intervies of view
+in PYTHON variable doesn't have any data TypeErrorwhile data stored inside meemory addresss have a data type
+
+**assigning elements to Python and memory spacing
+myListOne = [1,2,3]
+myListTwo
+[1, 2, 3]
+myListOne = [1,2,3]
+myListOne[0] = 99
+myListOne
+[99, 2, 3]
+myListTwo
+[1, 2, 3]
+
+assigning elemets to python and memory storage
+h1 = [1 ,2 ,3]
+taking copy h1 an dput it to h2
+
+h2 = h1[:]
+h1
+[1, 2, 3]
+h2
+[1, 2, 3]
+h1[0]
+1
+h1[0] = 67
+h1
+[67, 2, 3]
+h2
+[1, 2, 3]
+
+sytax to copy elemst from one list to another list
+import copy
+h2 = copy.copy(h1)
+h1
+[67, 2, 3]
+h2
+[67, 2, 3]
+
+***taking deep copy of list 
+import copy
+h2 = copy.deepcopy(h1)
+h1
+[67, 2, 3]
+h2
+[67, 2, 3]
+
+
+n = [1,2,3]
+m = n
+m = [1 ,2 ,3]
+m == n
+True
+n = [1 ,2 ,3]
+m is n
+False
+
+import math
+math.floor(3.5)
+3
+math.floor(-3.5)
+-4
+math.floor(3.6)
+3
+math.floor(3.9)
+3
+math.trunc(2.8)
+2
+math.trunc(-2.3)
+-2
+
+3
+#trunc moves value nearer to the origin
+0o20
+16
+0xFF
+255
+0b1000
+8
+#octal ,hexa ,binary
+
+oct(64)
+'0o100'
+hex(900)
+'0x384'
+bin(8907)
+'0b10001011001011'
+int(8.98)
+8
+
+#conversion from any number to the base of any number we use this method
+int('64',8)
+52
+int('10000',2)
+16
+int('9870',16)
+39024
+
+biteise operations
+a = 5
+b = 3   
+a & b
+1
+a | b   
+7
+a ^ b
+6
+~a
+-6
+bitwise operators in python
+a << 2
+20
+a >> 2
+1
